@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4A90E2&center=true&vCenter=true&width=600&lines=CSE+%28IDD%29+%40+IIT+%28BHU%29+Varanasi;Vision-Language-Action+%26+applied+ML+research;First-author+paper+%40+IS%26T+Electronic+Imaging+2027;Builder+of+ML+%2B+systems+projects" alt="typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4A90E2&center=true&vCenter=true&width=600&lines=CSE+%28IDD%29+%40+IIT+%28BHU%29+Varanasi;Vision-Language-Action+%26+applied+ML+research;First-author+paper+%40+IS%26T+Electronic+Imaging2027;Builder+of+ML+%2B+systems+projects" alt="typing SVG" />
   </a>
 </p>
 
